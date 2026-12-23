@@ -11,7 +11,7 @@
     <h1>My First PHP Program</h1>
 
     <?php
-        $name = "Sandeep Kumar";
+        $name = "Ayush Kumar";
         $course = "Computer Science and Engineering";
         $year = 2027;
 
